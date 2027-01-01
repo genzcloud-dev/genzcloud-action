@@ -1,0 +1,29 @@
+name: GENZCLOUD Deploy
+description: Validate a branch push or deploy to an existing approved GENZCLOUD project.
+author: GENZCLOUD
+branding:
+  icon: cloud
+  color: blue
+inputs:
+  project-id:
+    description: Existing GENZCLOUD project UUID.
+    required: true
+  mode:
+    description: validate (no network or deployment) or deploy (requires a supported scoped session).
+    required: false
+    default: validate
+  token:
+    description: Existing, legitimately issued GENZCLOUD CLI-scoped session token. Required only for deploy mode.
+    required: false
+  wait:
+    description: Wait for terminal deployment status (true or false).
+    required: false
+    default: 'true'
+outputs:
+  deployment-id:
+    description: Accepted deployment UUID. Empty for validate mode.
+  status:
+    description: validated in validation mode, otherwise the last recognized deployment status.
+runs:
+  using: node24
+  main: index.js

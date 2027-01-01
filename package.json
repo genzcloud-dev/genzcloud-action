@@ -1,0 +1,21 @@
+{
+  "name": "genzcloud-action",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Official GENZCLOUD GitHub Action developer beta preview",
+  "type": "commonjs",
+  "main": "index.js",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "check": "node --check index.js && node --check test/action.test.js",
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/genzcloud-dev/genzcloud-action.git"
+  },
+  "homepage": "https://docs.genzcloud.site/",
+  "license": "UNLICENSED"
+}
